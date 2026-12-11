@@ -1,4 +1,4 @@
-# Fake Plugs Furniture for Create: Power Grid (NeoForge 1.21.1)
+# Fake Plugs Furniture Mod for Create: Power Grid (NeoForge 1.21.1)
 
 Wall outlets and power strips that are **real Create: Power Grid electrical blocks**, plus plugs,
 cables and adapters you plug into them, and plugs you can stick onto CC: Tweaked computers.
