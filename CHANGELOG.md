@@ -1,6 +1,405 @@
 # Changelog
 
+## Sushi belt signs
+
+- Phone apps open as apps of their own, with a title bar and buttons, not as pages in the browser.
+
+- Cast to TV app, sushi status channel, booth Snake with a free dish, takeout pager, Host Stand reservation list (sneak + right-click), Arcade Cabinet, and the username on takeout receipts.
+
+- Orbit, Cross, Duo and Retro controllers for CC: Tweaked computers.
+
+- Reservation Kiosk and Sushi Reservations app with points, one bag per takeout order, Announcement Speaker, and Pear, GL, Ruko and Clicker remotes for CC: Tweaked computers.
+
+- KitchenBot Deluxe serves kiosk orders on a Serving Tray (dine in) or in a Takeout Bag. Right-click the air to unpack.
+
+- The order kiosk asks Dine in or Takeout, and the kitchen screen shows which.
+
+- DVDs play your own jpg, png, mp3 and mp4 files on a 3D TV: put them in the realplugs_media folder and rename a blank DVD to the file name.
+
+- Takeout Bag: a 3D paper bag with a receipt. Sneak + right-click the top of a block to set it down.
+
+- Right-click the air with a sign to change its sushi. The bot can mark a sushi sold out, has a daily gold chef's special, and the belt speeds up at lunch and dinner. Every fifth plate in the Plate Slot may win a capsule.
+- The Table Tablet is now a Self-Service Order Kiosk: a new menu screen with shakes, a cart and a username for the kitchen ticket. It takes no payment.
+
+- The KitchenBot Deluxe Belt keeps signs three plates apart, each followed by that sushi, and refills empty spots. Sign names are no longer hidden by the post. Right-click a sign to take it off the belt; use it on an empty spot to put it back.
+
+
+## KitchenBot Deluxe Belt
+
+- Makes sushi and sets it on the revolving sushi belt beside it.
+
+
+## Truck and home, last ideas
+
+- Truck banner, solar panel with fuel, rallies, night pitch, route list. Home routines, door, mail, soil and laundry alerts.
+
+
+## Custom pizza and town
+
+- Pizza Station with twelve toppings, random customer orders. Watch steps, messages, memos, photos, parking top-up and news. Snow clearing, water balloons, leaf piles, gift box, mayor award.
+
+
+## Restaurant and kitchen ideas
+
+- Secret shoppers, combos, kids meals, stamp poster, waiting line, table bell, tip sharing, inspector, chains, catering, five new cookers, sharpener, spills and mop.
+
+
+## Thermostat screen
+
+- A click anywhere on the thermostat opens its screen, with temperature, mode and power at the top.
+
+
+## Thermostat extras
+
+- Pages, slider, themes, custom icons, album art, weather, orders and visitors for computers.
+
+
+## Trade
+
+- Truck upgrades, delivery stops, festival contest, ingredient shop, smoke alarms, staff training.
+
+
+## Thermostat widgets
+
+- CC: Tweaked computers can put icon widgets and a media bar on a thermostat and receive taps. See docs/thermostat.lua.
+
+
+## Truck and cookers
+
+- Menu board, horn, selling spots, fridge and barrel feeding, burnt food with alerts. The oven makes pancakes from eggs instead of pizza from bread.
+
+
+## Outdoors and kitchen
+
+- Grill, fryer, oven, cutting board, sink, hood, food truck window and awning, patio, weather, festivals, signature dish, home delivery, seasonal outfits.
+
+
+## Seasons
+
+- Serene Seasons support with a built-in calendar otherwise. Seasonal and secret menus, birthdays, pets, dumbwaiter, trophies.
+
+
+## Everything update
+
+- Computer apps, desk set, uniforms, named guests and regulars, families, tourists, late regulars, chimes, calendar, decorations, photo booth, manual.
+
+
+## Computer and outfits
+
+- A computer with movable widgets. VIPs and food critics dress the part.
+
+
+## Clocks
+
+- Floor and wall clocks with 12 styles each, colours, real or Minecraft time and an alarm.
+
+
+## ServerBot pickup fix
+
+- Done orders now wait for the ServerBot, linked or not, and dishes go onto a linked Pass Counter.
+
+
+## Auto-done
+
+- Kitchen Screens mark orders done by themselves after ten seconds. Can be switched off on the screen.
+
+
+## Flair
+
+- Ticket rails (wall and ceiling), conveyor pass, counter lights, dish of the day, reservations, takeaway, music, panic button.
+
+
+## KitchenBot Deluxe
+
+- Cooks without ingredients and puts finished dishes on the nearest Pass Counter.
+
+
+## Birthday dessert and table numbers
+
+- The ServerBot leaves your chosen dessert on the table. The owner can renumber its tables.
+
+
+## Smart extras
+
+- Customer spawn status, watch alerts and screens, My Restaurant app, free parking, morning routine, power cuts.
+
+
+## Open Sign linking
+
+- Link Kitchen Screens and seats to the Open Sign, up to 100 blocks away.
+
+
+## Busy restaurant
+
+- Drive-thru, hired staff, dirty plates and bot cleanup, VIPs, unlocks, upgrades, food critic, rush hour.
+
+
+## Restaurant update
+
+- Pass Counter, table numbers, cooking minigame, order timers, Kitchen Robot, customer villagers, ratings, daily report.
+
+
+## Linked Kitchen Screens
+
+- Link a Kitchen Screen to a ServerBot and it delivers when staff press Done.
+
+
+## Automatic ServerBot
+
+- The ServerBot picks up kitchen orders by itself and delivers them to the customer.
+
+
+## Real-life prices
+
+- 1 spur = 1 cent. Food, shops, machines, parking, charging, vending and apps are priced like real life.
+
+
+## Numismatics
+
+- Restaurant and shop payments use Create: Numismatics coins or cards (1 old emerald = 8 spurs). Emeralds only without Numismatics.
+
+
+## Tablet extras
+
+- Set meals, all-you-can-eat, search, favourites, same again, order tracker, split bill, drink bar, food book, holiday menu.
+
+
+## Bigger menu
+
+- 12 new sushi, 14 new foods and desserts, 9 new drinks on the Table Tablet and sushi order tablet.
+
+
+## Fix: startup crash
+
+- Salad, pancakes and coffee were registered twice. The restaurant menu now reuses the kitchen items.
+
+
+## Food and drinks
+
+- 26 new foods and drinks on the Table Tablet, with 3D models (sushi too). Kitchen "Done" hands the cook the dish.
+- Sneak + right-click a table top to set food down; right-click to eat or sip it.
+
+## Two tablets
+
+- Sushi Order Panel: the sushi interface. Table Tablet: a general restaurant menu sent to the Kitchen Screen.
+- Express lane fixes and a lane check on the Tuning Wrench.
+
+## Lane, robot and recommendations
+
+- Express plates stop above the tablet that ordered them (after a minute they go to the player).
+- Robot: own A* pathfinding, keypad screen for up to 100 tables, cat mouth.
+- Recommendations reshuffle every in-game day.
+
+## Seats and loyalty update
+
+- Sit on counter stools and booth seats. Hand-make sushi with a timing bar.
+- Loyalty stamps and secret menu, star ratings on Sushi Signs, night-only lights, watch tap-to-pay.
+
+## Restaurant and watch update
+
+- Watch redesigned: app launcher with icons, switches, slide animations, Sushi app.
+- Tablet games, plate colours, ingredient stock and sold out, host stand, takeout window and bento, fish crate, manager app.
+
+## Ordering tablet
+
+- Sushi and table tablets redesigned: photo grid, category tabs, order history, confirm box, checkout.
+- Staff call, limited-time dishes, chef dishes, plate stack, place setting and chopsticks, capsule dispenser, table booking app.
+- Robot: birthday song, copy tables, charging dock.
+
+## Tablets and decor
+
+- Custom tablet menus (Tuning Wrench): your own items, names, prices; hide the standard list.
+- Tablets open on their own screen with Diegesis (sneak for the ordinary window) and mount on walls.
+- Dye tablets and decor. Noren, paper lantern, lucky cat, bamboo, menu board, fish art, booth seat, sushi sign.
+
+## Serving robot
+
+- Cat-eared robot: load drinks, link tables, order from the robot or a linked Table Tablet. Dye to recolour, name tag to name.
+
+## Everything update
+
+- Watch: radar face, health alerts, sleep log, find my phone, ambulance call.
+- Sushi: follow camera, custom specials, staff apron, tip jar, sales report.
+- Front desk and key cards, soda fountain, snack counter, fire alarm, check-in kiosk, heart monitor, viewing tank, hunt tags.
+- Apps: Capsule Collection, Snapfeed, Scavenger Hunt.
+
+## Watch, wrench and belts
+
+- Sushi belt: a full loop keeps turning; right-click an empty belt to turn it; arrows show direction.
+- Watch: tabs (Time, Home, Call, Cam, Tool, Auto, Look), 16 faces, 6 colours, quick messages, timer, stopwatch.
+- Tuning Wrench: sign, colour, price, belt speed and dome, auto chef dish, bell hours.
+
+## Shops and station
+
+- Sushi: four seasonal dishes, wasabi, soy sauce, delivery train on the express lane, waiting ticket kiosk.
+- Ramen machine, broth pot, solo booth, boba machine.
+- Claw, gacha and rhythm machines, self-checkout, hot food case, karaoke tablet, ticket gate, arrival board.
+
+## Wrist watch
+
+- Smart Watch shows on your wrist from the off hand. Press Z: Diegesis held station (plain screen without Diegesis).
+- Watch apps: home devices, scenes, today, answer intercom.
+- 12 new screen faces, face slideshow, pinned note.
+
+## Sushi and life update
+
+- Revolving sushi: conveyor belt, express lane, chef station with auto chef, order panel, plate slot with prize game, eight dishes and green tea.
+- Elevator, table tablet and kitchen screen, whiteboard, school bell.
+- Apps: Savings Bank, Vacation Mode, Quiz, Elevator, Parking Finder. Home map screen face.
+
+## Town update
+
+- Aquarium Feeder, Soil Sensor, Pet Door, Washer-Dryer.
+- Tracker Tags, Metal Detector, Megaphone, Fitness Band.
+- Broadcast Camera (live TV), Radio Station, Ticket Booth, Popcorn Machine, Prize Counter and tickets.
+- Food Delivery app, Post Office and parcels, Lease Box, Fuel Pump.
+- 20 new Smart Screen faces; station temperature on Weather; today's events on the display.
+
+## Add-ons
+
+- Build fix: `BEE_LOOP` is a plain SoundEvent.
+- Smart home: scene editor, voice scenes, occupancy sensor, blind sun schedule (sneak + right-click), Weather Station with a Rain starts routine, doorbell friends.
+- Gadgets: Smart Watch, drone camera, Photo Frame, Label Maker, Battery Tester.
+- Media: rental kiosk and return bin, photo booth, DJ Mixer.
+- Phone: Cloud Notes, Calendar, Share, Door Friends, Parental Controls, Speed Test, My Scenes.
+- Infrastructure: Breaker Box, Backup Battery, Home Generator, Smart Meter billing, guest switch, range extender.
+- Polish: Ponder notes, material textures, advancements, partial Spanish and German.
+
+## Smart Screen, link-source pods, intercom and docking
+
+- **Home Pod and Smart Screen are Smart Link Tool sources**, like a Scene Button. Link scene buttons, switches, dimmers, buttons, thermostats, locks, lights, plugs, A/C units and every other linkable device to them. Rename the Smart Link Tool on an anvil first and the name becomes a **tag** for each link ("movie", "kitchen"). Right-click a Pod to run what is linked; say "hey home, run movie", "turn off kitchen" or "everything linked off".
+- **Smart Screen** (was Smart Display) now uses the `smartscreen.bbmodel` shape (`blockbench/`): stand plus a panel tilted 32.5 degrees. Minecraft block models only allow 22.5, so the panel is drawn by a block-entity renderer at the exact angle (inventory icon uses 22.5). It faces the way you placed it. Old screens keep working.
+- **Faces** on the glass in the world: digital clock, analog clock, weather, photo frame, pixel pet, night mode.
+- **Diegesis zoom** (optional): right-click the screen and the camera moves in front of the glass. Tabs: Home (tiles for tagged links, quick scenes, mic), Intercom, Apps and Web (MOS on the screen's own tablet), Faces. The round stand button mutes it. Without Diegesis the old menu opens.
+- **Intercom**: screens, pods and Doorbell Cameras are stations (name them with a renamed Name Tag). Call a room, answer, hang up, broadcast to all rooms; the doorbell rings every screen. With **Simple Voice Chat** (optional) your voice within 6 blocks of one station comes out of the other station for everyone near it. Without it, "hey home, say ..." types the message across.
+- **Robot Vacuum** drives out of its dock front first, cleans, then returns to a spot in front of the dock, lines up, turns round and backs in slowly while beeping.
+- **Wall screen**: place the Smart Screen on the side of a block and it becomes a flat square of glass on the wall (same faces, tiles and zoom, no stand).
+- **Doorbell feed on the Smart Screen**: the Intercom tab lists door cameras with a View button; a ringing doorbell shows View and talk. The view becomes the camera feed inside the screen's frame (LIVE, name, status). You hear the door through the screen's speaker; right-click to talk back (Simple Voice Chat) and sneak to hang up.
+- **Batteries and gadgets**: AA, AAA, C, D, 9V and coin cells (single use), plus a rechargeable AA that charges at a USB socket. Gadgets with a battery compartment take them with sneak + right-click (empty hand takes them out): the **3D TV Remote** (2 AAA) and the **CD/DVD Player** (2 AA).
+- **3D TV** (smart wall device): six channels, a music visualiser or camera footage from a disc, 3D mode (red/cyan double image unless you wear **3D Glasses**). Voice, scenes and the smart-home links work with it. The remote points at it from up to 24 blocks.
+- **Discs**: blank CD-R, CD-RW, DVD-R, DVD-RW. Burn a music track from a Jukebox, or (DVD) camera footage. -R is write-once, -RW can be erased. The **Disc Case** holds eight. "Thank you for purchasing DVD! Hehehe!" the first time a new DVD is opened.
+- **Smart Screen**: 12 faces (new: aquarium, starfield, fireplace, matrix, moon and day, pong demo), a kitchen timer shown on the glass, auto night face, new **Cams** tab (watch any camera you may view), **Tools** tab (timer, security overview, lock all doors, auto night).
+- **Cameras**: a **Camera** (2 AA) takes captioned photos (place, day, time, who is in front of you); right-click a Smart Screen with a photo to add it to the Photo frame face (Tools tab clears them). A **Camcorder** (2 AA) records, and when you stop with a DVD-R/RW in the other hand the footage is burned onto it. Burning discs from a Jukebox or a camera now works (an event handles the click those blocks used to swallow).
+- **Routines** (Smart Screen, Auto tab): four "when X happens, do Y" slots. Triggers: sunset, sunrise, smoke alarm, water leak, window opens, motion, doorbell rings. Actions: run or switch linked things, lock all doors, scenes Morning/Night/Away/Home.
+- **Walkie-Talkie** (1 x 9V, needs Simple Voice Chat): right-click to talk, click a block to change channel (1-8); anyone on the channel within 500 blocks with a powered walkie-talkie in their hotbar hears you.
+- **Face pack**: the Smart Screen now has 52 faces (40 new), shown 10 to a page in the Faces tab: binary clock, word clock, sun arc, daylight, thunderstorm, snowfall, fireflies, lava lamp, radar, heartbeat, equalizer, hourglass, pixel heart, bouncing DVD logo, snake, tetris, invaders, candle, compass, coordinates, month calendar, cat, robot, ghost, creeper, enderman eyes, portal, rainbow, checkerboard, plasma, bubbles, city at night, mountains, cow, traffic light, day progress, stopwatch, Wi-Fi bars, welcome, disco.
+- **Presence**: the screen shows who is home (32 blocks); routines can trigger on "Someone arrives" and "Everyone leaves".
+- **Energy**: Tools tab shows devices on, estimated watts and kWh a day.
+- **Kids mode** (Tools tab): the screen's tablet blocks web addresses containing words from the `blockedSites` config list.
+- **MOS apps**: Maps (position, direction to spawn, saved waypoints) and Network (Wi-Fi networks with signal bars).
+- **Car dashboard face**: speed of you, your boat, minecart or horse.
+- **Sounds**: camera shutter, disc spin-up, relay click and door chime (own sounds, not vanilla).
+- **Config screen** (Mods > Real Plugs > Config) with new options: routinesEnabled, walkieRange, blockedSites.
+- **Guide book**: craft a book with redstone, or take it from the creative tab.
+- Fix: routine constants no longer clash with the Smart Timer's own TRIGGERS.
+- **Creative tab sections** with [Modern Tabs](https://github.com/Roboter007/ModernTabs) (optional, client side; nothing to install on servers): one Real Plugs tab split into collapsible sections - Power & Network, Smart Home, Home & Furniture, Kitchen & Food, Computer Parts, Phones & Apps, Gadgets & Media, Parking, Shops & Office. Without Modern Tabs it is one tab, ordered the same way. Sections are data (`assets/realplugs/moderntabs/` and item tags `realplugs:tab/*`), so you can edit them with a resource pack. Items with extra data (plug and cable variants, cartridges, the guide book) that are not claimed by a section show below the sections.
+- **Instant film**: the Camera needs it; prints show the biome (desert, snow, water, forest, cave, nether, end) and look right in item frames.
+- **Karaoke Microphone** (2 AAA): your voice comes out of the nearest TV (Simple Voice Chat) and the TV shows who is singing.
+- **Game Console** (2 AA): Pong on the 3D TV, tilt your view to move the paddle, first to 5.
+- **Flashlight** (2 AA): a light follows where you point it.
+- **Delivery Drone**: item in the other hand, click the block to leave it at; the drone flies there, lowers it and leaves.
+- **Garage Door Opener** (coin cell): pair doors, trapdoors and gates (sneak + click), right-click to open or close them all.
+- **EV Charger** (smart wall device): charges phones, tablets and rechargeable cells within 3 blocks, twice as fast at night.
+- **Guest Wi-Fi Card**: right-click a router to print its guest (or main) Wi-Fi; hold with a phone to join, or use it on a Smart Screen.
+- **Music in all rooms** (Call tab): the same disc plays from every screen, pod, radio and TV within 48 blocks.
+- **Pet cam**: a camera near a pet feeder sends a photo of the pets at feeding time to every Smart Screen.
+- Five new Ponder scenes (hub linking, screen apps, intercom, Roomba docking).
+
+## Voice assistant
+
+- Home Pod (a listening speaker) and Smart Display (a home screen with scenes, lights, locks, cameras and doorbell). Say "hey home ..." in chat within 16 blocks of a listening one: lights, colours, dimming, scenes, locks, thermostat, vacuum, music, timers, announcements, time, weather, jokes.
+
+## Everything 4
+
+- Range: swinging oven door, steam, a DONE marker on its screen, hood draws steam; oven bakes Dough (bread), Cookie Dough, Pie Dough and Raw Lasagne at the right temperature.
+- BBQ Grill (charcoal), cooking skill levels with bonus portions.
+- Link Clipboard (copy/paste links) and Link Wizard (auto-link lights).
+- Phone: Device Finder, Weather, Robot Vacuum apps.
+- Room kits (/place template realplugs:kit_kitchen, kit_living_room, kit_bedroom) and 11 advancements.
+
+## Dock fix
+
+- Fixed: the Robot Vacuum Dock only did anything when the game clock happened to line up with its timer, so most docks never got a robot. Same fix for the Smart Plant Pot.
+
+## Range screen
+
+- A small floating screen in front of the Range shows the oven (on/off, temperature, tray) and the four burners (on, and a pan, pot or kettle), instead of action-bar messages.
+
+## Roomba, 3D food, shop fix
+
+- The Robot Vacuum is now a real robot (an entity) that lives on its dock: it rolls around, picks up items, bins rotten food and goes home to charge.
+- Foods are small 3D models with a textured palette.
+- Fixed: the Shop Display showed the missing-model texture (its blockstate wanted a facing it does not have).
+- scripts/house_upgrade.py adds smart-home upgrades to a house schematic.
+
+## Range and barrier
+
+- The barrier arm swings up and down (animated), including the arm extension pieces.
+- The Stove is now a Range: four burners that hold pans, pots and kettles, and an oven that takes an Oven Tray with a temperature and power setting. With Diegesis, an empty-handed click zooms to the knobs.
+
+## Barrier arm
+
+- ParkPoint Barrier Arm Extension: one-block pieces of arm you place in line with a barrier's arm (up to 12) to close wider lanes. They lift and lower with the barrier.
+
+## Ponder
+
+- 22 new Ponder scenes in 7 schematics (smart showcase, security, kitchen, storage, shop, play, comfort): controllers, linking, scenes and the Home Hub, the thermostat panel, lights, cameras, alarm, cooking, appliances, the fridge, storage, dishes, vending, shop displays, ATM, arcade, party props, usable furniture, leaks, automation and helpers.
+- scripts/gen_ponder_scenes.py writes the schematics and the scene code; run gen_ponder_lang.py after it.
+
+## Everything 3
+
+- Cutting Board and Kitchen Knife, Grocery Bag, Lunch Box, Recipe Card, Shop Display with Loyalty Cards and Coupons, Robot Vacuum.
+- Alarm guest codes, camera night vision, a chime per doorbell visitor, aquarium feeding, Dish Soap in the dishwasher, faster kettle with a water heater.
+- Phone: Camera Gallery, Mailbox, Chores, and sharing the Shopping List with another player.
+
+## Everything 2
+
+- 18 decor and furniture pieces (some usable: piano, clock, dartboard, bathtub, shower, toilet, karaoke, record player, pinball).
+- Smart: curtains, garage opener, motion light, water valve, panic button, projector, water heater, pet feeder, plant pot.
+- Pantry, Wine Rack, Safe, Compost Caddy, Home Hub (presence modes, schedule), alarm zones and stay mode, camera zoom.
+- Arcade: Dice Duel and Mind Reader. Phone: Home, Meal Planner and Utility Bills apps.
+
+## Fridge update
+
+- Fridge Freezer is two blocks tall with a water dispenser (Reusable Bottle or glass bottle). With Diegesis it opens as a scene: the fridge with its door open and 27 shelf slots.
+
+## Kitchen 2
+
+- Fixed: missing import in HomeRegistry (build error); the Bookcase is now the one functional bookcase (no duplicate id).
+- Stove, Kettle and Tea, five new foods, Kitchen Island, Bar Stool, Fruit Bowl, Range Hood, Spice Rack.
+
+## Controllers update
+
+- ParkPoint-style screens; Smart Switch, Dimmer and Button join into gang plates; Smart Remote; 9 more scenes; espresso machine model.
+- A thermostat now links up to 48 devices (paged panel) and can link the Doorbell Camera.
+
+## Everything update
+
+- Alarm Panel, Camera Monitor, coloured lights, Custom scene, Energy Monitor.
+- Fridge, food spoiling on the ground, Toaster, Blender, Microwave, stew and omelette, set-table bonus.
+- Vending discounts, happy hour and sold-out alerts; My Machines, Scene Widget and Delivery apps; ATM; #photo in texts.
+
+## Kitchen, vending and scenes update
+
+- Vending machine: open shelves that show the stock; sales log, takings box, category labels, sold-out lights, per-slot limits.
+- Fixed: sneaking with empty hands opened the Diegesis keypad instead of the owner screen.
+- Fixed: the Smart Link Tool's right-click was swallowed by the thermostat, Scene Button and devices.
+- Scene Button: 11 preset scenes (sneak + right-click opens the scene menu). Locks only unlock for their owner.
+- Dishes are 3D and placeable (square plates). New: Dish Rack, Cupboard, Frying Pan, Cooking Pot, Dish Soap.
+- Scene menu with automatic triggers; dimmable smart lights; thermostat control panel (sneak + right-click); hideable door opener; Security Camera and Doorbell Camera.
+- Recipe Book: "what can I make", favourites, recently viewed. New Shopping List app.
+
 ## Unreleased
+- Vending machine: sneak + right-click opens a stock and price screen (a price per slot, saved with the machine). The old sneak-with-an-item restock did not work in the game (it skips a block's use method); the screen replaces it.
+- Recipe Book MOS app (all mods' recipes), Cutlery Set, Scrub Sponge, Kitchen Sink.
+- Dishes (Plate, Bowl, Mug: durability is cleanliness) and the Dishwasher.
+- Smart Trash Can, Kitchen Timer, Vacation Mode, Lock; doorbell intercom; door opener as a window opener; Power Meter.
+- Smart Radio, Door Opener, Mailbox, Leak Sensor; sleep score; thermostat setback while sleeping; double coffee on rest days.
+- Alarm Clock: snooze, rest day time, tones; Smart Bed Sensor (with sleep tracking), Do Not Disturb Sign, Smart Coffee Maker (and the Coffee item); the Night Light fades in before an alarm.
+- Smart Alarm Clock: settable time (sneak + right-click), wakes sleepers, and sleeping through the night ends at the alarm time.
+- Smart Window Sensor, Smoke Detector, Alarm Clock (a scene source), Night Light; Water Tap.
+- Water Cooler and Water Purifier (Tough As Nails, need power; config `waterMachinesNeedPower`), Smart Scene Button (works with the Smart Link Tool), Smart Doorbell, Fuse circuit component.
+- Tough As Nails support (optional): Drinking Fountain, Plastic Water Bottle (one use) and Reusable Bottle; thirst values are item tags.
 - Vending keypad has letters and numbers (A-D and 1-2: slots A1 to D2, X clears, OK buys). New config `config/realplugs-common.toml`: `tvsNeedPower` (default true) turns the power requirement of Cartridge and CineBloco TVs and consoles on or off.
 - CineBloco integration written against the real mod: its screens (tv, tv_parte, tv_crt, monitor, monitor_preto, quadro, telao, telao_parte, projetor) need power from a Real Plugs outlet and are switched off through CineBloco's own POWER control without it. Vending machine: restocking also pulls matching stacks from the inventory, and the item tooltip explains how to restock.
 - Vending machine is two blocks tall (both halves full blocks, either half works, new models; machines placed before stay one block). New smart devices: Siren, Sprinkler, Motion Sensor, Heater. Smart Link Tool: the Smart Thermostat now runs linked devices and A/C units (heaters on when cold, fans on when hot, ...). Network Tester item. Case Fan circuit component (a load that cools the whole board while it runs). Optional Cartridge and CineBloco integration: the Real Plugs game console is removed in favour of Cartridge's consoles, an HDMI Link Cable links a console to a TV, and consoles and TVs need power from a Real Plugs outlet. The `cartridge_mod` and `cinebloco` mods are optional dependencies.
