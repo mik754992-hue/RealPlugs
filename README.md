@@ -1,4 +1,4 @@
-# Fake Plugs Furniture Mod for Create: Power Grid (NeoForge 1.21.1)
+# Real Plugs for Create: Power Grid (NeoForge 1.21.1)
 
 Wall outlets and power strips that are **real Create: Power Grid electrical blocks**, plus plugs,
 cables and adapters you plug into them, and plugs you can stick onto CC: Tweaked computers.
@@ -599,3 +599,17 @@ Nothing here needs the mod, and Tough As Nails does not need Real Plugs; with bo
 - **Recipe Book** (a MOS app on the MPhone, MTab and MPocket, preinstalled, no Wi-Fi needed): look up how to make anything from **every mod in the game** (it reads all the loaded recipes, so Create's mixing, pressing, smelting and so on show up). Type `mos://recipes/s/<name>` in the address bar (use + for a space), or browse by letter or by mod; an item's page shows where it is made, what it needs (with the crafting pattern for shaped recipes) and what it is used to make.
 - **Cutlery Set** (iron, 2 per craft): a dish for any food. **Scrub Sponge** (sponge, string, green dye): hold it in your other hand while washing a dish by hand and each wash cleans twice as much. **Kitchen Sink** (water tap, iron, cauldron, smooth stone): a counter with a basin; it does what the Water Tap does and washes dishes 50% at a time.
 
+
+
+## Smart Screen, Home Pod, intercom and voice chat
+
+- Link tool: select a Home Pod or Smart Screen, then click devices. Rename the tool on an anvil to tag them. Pod: right-click runs the links, sneak + right-click mutes.
+- Screen: right-click (Diegesis: zoom to the glass). Name a room with a Name Tag renamed on an anvil, used on the pod or screen.
+- Voice commands (say "hey home ..." in chat near a listening pod or screen): `call kitchen`, `broadcast`, `answer`, `hang up`, `say <message>`, `run <tag>`, `turn on/off <tag>`, `everything linked off`.
+- Simple Voice Chat (optional): voice goes through located sound at the other station. Diegesis and Simple Voice Chat are both optional; the API jar in `libs/` is compile-only.
+- The Blockbench source of the screen is `blockbench/smartscreen.bbmodel`.
+
+
+## Creative tab sections (Modern Tabs)
+
+Install [Modern Tabs](https://github.com/Roboter007/ModernTabs) (NeoForge 1.21.1) to get collapsible sections in the Real Plugs creative tab. Real Plugs ships the files it reads: `assets/realplugs/moderntabs/designs/main.json` (the tab), `assets/realplugs/moderntabs/sections/*.json` (the sections) and the item tags `data/realplugs/tags/item/tab/*.json` (which items go in which section). Edit those to rearrange.
